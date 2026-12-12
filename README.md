@@ -1,8 +1,5 @@
-## Hi, I'm Mohamed! 👋
-
+Hi, I'm Mohamed 👋
 CS student at EELU · Full-stack MERN developer in Cairo, Egypt
-
-### A little more about me...
 
 ```javascript
 const about = {
