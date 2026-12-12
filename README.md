@@ -1,8 +1,18 @@
-Full-stack MERN developer in Cairo, Egypt. I build web apps end to end: React and TypeScript on the front, Node.js and Express on the back, MongoDB for the data.
+## Hi, I'm Mohamed! 👋
 
-React, TypeScript, JavaScript, HTML5, CSS, Angular · Node.js, Express, REST APIs, JWT, OTP flows · MongoDB, Redis, MySQL, PostgreSQL, Prisma · Docker, GitHub Actions, RabbitMQ, Git, Linux · Also Java and C#
+CS student at EELU · Full-stack MERN developer in Cairo, Egypt
 
-Finishing my Computer Science degree at EELU (June 2027).
+### A little more about me...
 
-LinkedIn: https://www.linkedin.com/in/mohamedhashemdev/
-GitHub: https://github.com/mohamed-hashem182005
+```javascript
+const about = {
+  code: ["JavaScript", "TypeScript", "Java", "C#"],
+  frontend: ["React", "Angular", "HTML5", "CSS"],
+  backend: ["Node.js", "Express", "REST APIs", "JWT", "OTP flows"],
+  data: ["MongoDB", "MySQL", "PostgreSQL", "Redis", "Prisma"],
+  infrastructure: ["Docker", "GitHub Actions", "RabbitMQ", "Linux"],
+  interests: ["backend systems", "authentication", "clean APIs"]
+}
+```
+
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/mohamedhashemdev/) · [GitHub](https://github.com/mohamed-hashem182005)
