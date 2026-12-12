@@ -1,7 +1,8 @@
-# Mohamed Hashem
+Full-stack MERN developer in Cairo, Egypt. I build web apps end to end: React and TypeScript on the front, Node.js and Express on the back, MongoDB for the data.
 
-Backend developer in Cairo, Egypt. I build APIs and services with Node.js, TypeScript and Java, mostly around authentication, data integrity and systems that have to keep working without a connection.
+React, TypeScript, JavaScript, HTML5, CSS, Angular · Node.js, Express, REST APIs, JWT, OTP flows · MongoDB, Redis, MySQL, PostgreSQL, Prisma · Docker, GitHub Actions, RabbitMQ, Git, Linux · Also Java and C#
 
-## Contact
+Finishing my Computer Science degree at EELU (June 2027).
 
-[LinkedIn](https://www.linkedin.com/in/mohamedhashemdev/)
+LinkedIn: https://www.linkedin.com/in/mohamedhashemdev/
+GitHub: https://github.com/mohamed-hashem182005
