@@ -4,9 +4,9 @@ CS student at EELU · Full-stack MERN developer
 
 ```javascript
 const about = {
-  code: ["JavaScript", "TypeScript", "Java", "C#"],
+  code: ["JavaScript", "TypeScript", "Java"],
   frontend: ["React", "Angular", "HTML5", "CSS"],
-  backend: ["Node.js", "Express", "REST APIs", "JWT", "OTP flows"],
+  backend: ["Node.js", "Express", "REST APIs", "Java", "Springboot"],
   data: ["MongoDB", "MySQL", "PostgreSQL", "Redis", "Prisma"],
   infrastructure: ["Docker", "GitHub Actions", "RabbitMQ", "Linux"],
   interests: ["backend systems", "authentication", "clean APIs"]
